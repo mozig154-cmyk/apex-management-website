@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-labelledby="title desc">
+<title id="title">APEX Management Solutions</title><desc id="desc">Navy and silver APEX wordmark with a silver swoosh and the tagline Together for a Better Tomorrow.</desc>
+<defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce4ec"/><stop offset=".5" stop-color="#8294a8"/><stop offset="1" stop-color="#c5d0dc"/></linearGradient></defs>
+<g fill="#071a35"><path d="M25 112 91 18h34l66 94h-39l-14-22H76l-15 22H25zm72-51L82 76h43L97 61z"/><path d="M188 112V18h104c42 0 64 16 64 47s-22 47-64 47h-68v-29h64c20 0 30-6 30-18s-10-18-30-18h-64v65h-36z"/><path d="M372 18h158v29H408v9h109v27H408v29h-36V18z"/><path d="M539 18h42l-44 46 48 48h-45l-27-29-27 29h-44l48-48-44-46h44l23 27z"/></g>
+<path d="M58 128c124 20 297 12 475-34 30-8 53-18 76-32-23 28-56 47-91 58-154 49-337 47-460 8z" fill="url(#silver)"/>
+<path d="M602 18l5-12 5 12 12 5-12 5-5 12-5-12-12-5z" fill="#8ea4ba"/>
+<text x="320" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#071a35">MANAGEMENT SOLUTIONS</text>
+<text x="320" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-style="italic" letter-spacing="1.2" fill="#6d8095">Together for a Better Tomorrow</text>
+</svg>
